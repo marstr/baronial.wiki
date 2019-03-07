@@ -16,7 +16,7 @@ The effect of this strategy is that once your transactions are all added to baro
 Once you've figured out how much spending power is available to you by finding the sum of the balances of your accounts, it's time to divide that spending power into different categories. The budget seeks to show precisely that split. When done correctly, the sum of all of the balances of all the budget will be exactly equal to the sum of all of the balances of your accounts.
 
 ## Organizing your Money
-There are nearly as many different ways that you could organize money as there are people on Earth today. Baronial's goal is to allow you to capture the way you want to organize your finances without imposing any opinion. Over time more features will certainly come. However, the tools that baronial provides out of the box today are:
+There are nearly as many different ways that you could organize money as there are people on Earth today. Baronial's goal is to allow you to capture the way you want to organize your finances without imposing any philosophy. Over time more features will certainly come. However, the tools that baronial provides out of the box today are:
 1. The ability to split up your money in a nested fashion, the way you're already used to storing files in folders on your computer. Each folder represents a different category or sub-category of spending.
 1. Commands that allow you to easily fetch the balance of a particular folder, or find the sum of the funds a folder and all of its children.
 1. The ability to create transactions, and split a single transactions effects across many budgets and/or accounts as appropriate.
